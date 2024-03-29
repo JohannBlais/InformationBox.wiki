@@ -35,7 +35,7 @@ It is not planned to implement the new visual style in the .NET 1.1 branch, and 
 The project is available on NuGet, deployable using the installers, or compilable from source.
 
 **Features**
-* Multilanguage support (contributors needed). [Here](Supported Languages) is a list of supported languages.
+* Multilanguage support (contributors needed). [Here](<Supported Languages>) is a list of supported languages.
 * New visual style using glass components (.NET 2.0+ only).
 * Scrollable when the text is too large.
 * Message is selectable for easy copy (Ctrl-C).
@@ -57,12 +57,12 @@ The project is available on NuGet, deployable using the installers, or compilabl
 * Support for .NET 7.0 (windows)
 * Support for .NET 8.0 (windows)
 * Help file support.
-* Possibility to show modeless boxes, details [here](Modeless boxes).
-* Possibility to define [scopes](InformationBox scopes).
+* Possibility to show modeless boxes, details [here](<Modeless boxes>).
+* Possibility to define [scopes](<InformationBox scopes>).
 * Opacity (10 to 100%)
 * Developer friendly (provide-only-what-you-want-to-customize constructor).
 * Visual Designer. Customize your InformationBox and the designer generates the code!
 * Available for FREE even for commercial use. 
 
-[Screenshots](Screenshots) | [Samples](Samples) | [Contributors](Contributors) | [Contribute](Contribute) | [InformationBox in action](InformationBox in action)
+[Screenshots](Screenshots) | [Samples](Samples) | [Contributors](Contributors) | [Contribute](Contribute) | [InformationBox in action](<InformationBox in action>)
 
