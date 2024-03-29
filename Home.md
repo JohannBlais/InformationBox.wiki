@@ -64,5 +64,3 @@ The project is available on NuGet, deployable using the installers, or compilabl
 * Visual Designer. Customize your InformationBox and the designer generates the code!
 * Available for FREE even for commercial use. 
 
-[Screenshots](Screenshots) | [Samples](Samples) | [Contributors](Contributors) | [Contribute](Contribute) | [InformationBox in action](<InformationBox in action>)
-
