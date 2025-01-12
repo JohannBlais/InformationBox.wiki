@@ -8,4 +8,4 @@
 * **Eduardo Quintana** (Brazilian Portuguese)
 * **Tim Musschoot** (Dutch)
 * **khaledmahmoud123** (Arabic)
-* [PresinesLS](https://github.com/PresinesLS) (Spanish)
+* [Pablo Resines](https://github.com/PresinesLS) (Spanish)
