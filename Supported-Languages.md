@@ -4,4 +4,4 @@
 * Dutch (Tim Musschoot)
 * English
 * French
-* Spanish ([PresinesLS](https://github.com/PresinesLS))
+* Spanish ([Pablo Resines](https://github.com/PresinesLS))
