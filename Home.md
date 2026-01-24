@@ -40,6 +40,7 @@ The project is available on NuGet, deployable using the installers, or compilabl
 * Scrollable when the text is too large.
 * Message is selectable for easy copy (Ctrl-C).
 * Possibility to modify the colors (back colors).
+* Possibility to change the font and color of the content.
 * Auto closing after _n_ seconds.
 * Pretty icons included as replacements for the old MessageBox icons.
 * Many new icons added to the default ones.
